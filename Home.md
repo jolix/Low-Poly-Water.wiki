@@ -14,8 +14,14 @@ Welcome to the Low Poly Water asset wiki!
 
 3. Adjust the properties to your liking using the inspector window.
 
+## Performance Tips
 
-      <a href="http://i.imgur.com/Im5wdTP.png" target="_blank"><img src="http://i.imgur.com/Im5wdTP.png"/></a>
+The Low Poly Water asset is optimized for performance. However, some features can be too heavy for low-end hardware. 
+If performance is an issue, **Flat** or **VertexLit** **Shading** is recommended. Furthermore, if waves are not required, turning them off is the way to go. **LowQuality** waves are faster than **HighQuality** ones. Lastly, disabling the **Shore Blend** feature can boost performance as well.
+
+## Property Documentation
+
+<a href="http://i.imgur.com/Im5wdTP.png" target="_blank"><img src="http://i.imgur.com/Im5wdTP.png"/></a>
 
 
 LowPolyWater.cs Script | '
@@ -25,7 +31,7 @@ Camera | The main camera. This is used to grab the depth texture if Shore Blend 
 Size | The size of the water plane.
 Scale | Change this property to get bigger or smaller triangles.
 Noise | Offset the vertices with random noise.
-Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a Square water plane.
+Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a square water plane.
 
 Lighting | '
 :---|:---
@@ -39,8 +45,8 @@ Shading | **Flat:** Pixels inside a triangle have always the same color. Lightin
 
 Ripples | '
 :---|:---
-Ripples Speed | The speed of the water ripples.
-Ripple Height | The amplitude of the ware ripples.
+Ripple Speed | The speed of the water ripples.
+Ripple Height | The amplitude of the water ripples.
 
 Waves | '
 :---|:---
