@@ -30,7 +30,7 @@ Enable Waves | **Off:** Disable waves. <br> **LowQuality:** These waves are calc
 Wave Length | The length of the waves.
 Wave Stretch | Higher values stretch out the waves in the perpendicular travel direction.
 Wave Speed | The travel velocity of the waves.
-Wave Heigth | The amplitude of the waves.
+Wave Height | The amplitude of the waves.
 Wave Steepness | The steepness of the waves.
 Wave Direction | The travel direction of the waves.
 
