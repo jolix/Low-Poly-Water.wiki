@@ -2,7 +2,9 @@ Welcome to the Low Poly Water asset wiki!
 
 Latest documentation version: https://github.com/jolix/Low-Poly-Water/wiki
 
-[Support: jolixmail@gmail.com](mailto:jolixmail@gmail.com) |  [Feature Requests](https://goo.gl/forms/MJRijdJPGKXwqjts2)
+[Support: jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
+
+[Feature Requests](https://goo.gl/forms/MJRijdJPGKXwqjts2)
 
 ## Getting Started
 
