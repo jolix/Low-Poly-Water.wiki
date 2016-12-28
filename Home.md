@@ -1,5 +1,23 @@
 Welcome to the Low Poly Water asset wiki!
 
+
+## Getting Started
+
+1. Drag one of the water prefabs (inside the Prefab folder) to the scene.
+
+      <a href="http://i.imgur.com/YUek0aI.png" target="_blank"><img src="http://i.imgur.com/YUek0aI.png"/></a>
+
+2. Select the prefab object in the scene.
+
+      <a href="http://i.imgur.com/nR1Lqul.png" target="_blank"><img src="http://i.imgur.com/nR1Lqul.png"/></a>
+
+
+3. Adjust the properties to your liking using the inspector window.
+
+
+      <a href="http://i.imgur.com/Im5wdTP.png" target="_blank"><img src="http://i.imgur.com/Im5wdTP.png"/></a>
+
+
 LowPolyWater.cs Script | '
 :---|:---
 Material | A low poly water material of choice.
