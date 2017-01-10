@@ -32,6 +32,7 @@ If performance is an issue, **Flat** or **VertexLit** **Shading** is recommended
 
 <a href="http://i.imgur.com/Im5wdTP.png" target="_blank"><img src="http://i.imgur.com/Im5wdTP.png"/></a>
 
+### LowPolyWater.cs Script
 
 LowPolyWater.cs Script | '
 :---|:---
@@ -41,6 +42,9 @@ Size | The size of the water plane.
 Scale | Change this property to get bigger or smaller triangles.
 Noise | Offset the vertices with random noise.
 Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** Generates a square water plane.
+
+
+### Lighting
 
 Lighting | '
 :---|:---
@@ -52,11 +56,14 @@ Smoothness | The smoothness of the water surface.
 Fresnel (A) | An 8-bit alpha texture approximating a fresnel lens. A default texture is provided in the Textures subfolder.
 Shading | **Flat:** Pixels inside a triangle have always the same color. Lighting is calculated in the vertex shader. <br> **VertexLit:** Lighting is calculated in the vertex shader. <br> **PixelLit:** Lighting is calculated in the fragment shader. Slowest option.
 
+### Ripples
+
 Ripples | '
 :---|:---
 Ripple Speed | The speed of the water ripples.
 Ripple Height | The amplitude of the water ripples.
 
+### Ripples
 Waves | '
 :---|:---
 Enable Waves | **Off:** Disable waves. <br> **LowQuality:** These waves are calculated using the Noise Texture. This option is faster than HighQuality, but the texture sampling can cause flickering/jittering of the lighting. <br> **HighQuality:** Based on Trochoidal or Gerstner waves. Slowest Option. 
