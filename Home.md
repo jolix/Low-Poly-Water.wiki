@@ -34,7 +34,7 @@ If performance is an issue, **Flat** or **VertexLit** **Shading** is recommended
 
 ### LowPolyWater.cs Script
 
-LowPolyWater.cs Script | '
+Property | Description
 :---|:---
 Material | A low poly water material of choice.
 Camera | The main camera. This is used to grab the depth texture if Shore Blend is enabled.
@@ -46,7 +46,7 @@ Grid Type | **Hexagonal:** Generates an hexagonal water plane. <br> **Square:** 
 
 ### Lighting
 
-Lighting | '
+Property | Description
 :---|:---
 Color | The color of the water.
 Specular Gloss | Specular lighting gloss intensity.
@@ -58,13 +58,14 @@ Shading | **Flat:** Pixels inside a triangle have always the same color. Lightin
 
 ### Ripples
 
-Ripples | '
+Property | Description
 :---|:---
 Ripple Speed | The speed of the water ripples.
 Ripple Height | The amplitude of the water ripples.
 
-### Ripples
-Waves | '
+### Waves
+
+Property | Description
 :---|:---
 Enable Waves | **Off:** Disable waves. <br> **LowQuality:** These waves are calculated using the Noise Texture. This option is faster than HighQuality, but the texture sampling can cause flickering/jittering of the lighting. <br> **HighQuality:** Based on Trochoidal or Gerstner waves. Slowest Option. 
 Wave Length | The length of the waves.
@@ -74,14 +75,18 @@ Wave Height | The amplitude of the waves.
 Wave Steepness | The steepness of the waves.
 Wave Direction | The travel direction of the waves.
 
-Shore Blend | '
+### Shore Blend
+
+Property | Description
 :---|:---
 Enable Shore | Toggles the shore blend feature. Toggle off for best performance.
 Shore Color | The color of the shore blend.
 Shore Intensity | The intensity of the blending/fading into the shore.
 Shore Distance | The distance from the edge intersection to start blending with the shore.
 
-Other | '
+### Other
+
+Property | Description
 :---|:---
 Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers between 0 and 255.
 
