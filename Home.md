@@ -25,7 +25,7 @@ Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 ## Performance Tips
 
-The Low Poly Water asset is optimized for performance. For example, all wave and ripple calculations are performed on the GPU. The CPU-load is near 0. However, some high quality features can be too heavy for very low-end hardware. 
+The Low Poly Water asset is optimized for performance. All wave and ripple calculations are performed on the GPU. The CPU-load is near 0. However, some high quality features can be too heavy for very low-end hardware. 
 If performance is an issue, **Flat** or **VertexLit** **Shading** is recommended. Furthermore, if waves are not required, turning them off is the way to go. **LowQuality** waves are faster than **HighQuality** ones. Lastly, disabling the **Shore Blend** feature can boost performance as well.
 
 ## Property Documentation
