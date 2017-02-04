@@ -5,8 +5,6 @@ Welcome to the wiki and thank you for purchasing Low Poly Water!
 
 For feedback and support: contact [@lejolix](https://twitter.com/messages/compose?recipient_id=396533266) or [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
 <br>
-For feature requests: [Google Form](https://goo.gl/forms/MJRijdJPGKXwqjts2)
-<br>
 Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
 **A lot of issues are solved in the next update. It takes a few days for the Unity store to approve. You can also contact me if you want the update immediately.**
