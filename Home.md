@@ -7,8 +7,6 @@ For feedback and support: contact [@lejolix](https://twitter.com/messages/compos
 <br>
 Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
-_A lot of issues are solved in the next update. It takes a few days for the Unity store to approve. You can also contact me if you want the update immediately._
-
 ## Getting Started
 
 1. Drag one of the water prefabs (inside the Prefab folder) to the scene.
