@@ -3,7 +3,7 @@ Welcome to the wiki and thank you for purchasing Low Poly Water!
 **Please consider rating the package in your [asset downloads](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=Low%20Poly%20Water) or leave a review on the [asset page](http://u3d.as/GbJ). This will help the growth of this asset.**
 
 
-For feedback and support: contact [@lejolix](https://twitter.com/messages/compose?recipient_id=396533266) or [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
+For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com) 
 <br>
 Latest online documentation: https://github.com/jolix/Low-Poly-Water/wiki
 
