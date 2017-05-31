@@ -1,0 +1,12 @@
+**Table of Contents**
+* [Getting Started](https://github.com/jolix/Low-Poly-Water/wiki#getting-started)
+* [Property Documentation](https://github.com/jolix/Low-Poly-Water/wiki#property-documentation)
+  * [LowPolyWater Component](https://github.com/jolix/Low-Poly-Water/wiki#lowpolywater-component)
+  * [Lighting](https://github.com/jolix/Low-Poly-Water/wiki#lighting)
+  * [Reflection](https://github.com/jolix/Low-Poly-Water/wiki#reflection)
+  * [Waves](https://github.com/jolix/Low-Poly-Water/wiki#waves)
+  * [Depth Effects](https://github.com/jolix/Low-Poly-Water/wiki#depth-effects)
+  * [Other](https://github.com/jolix/Low-Poly-Water/wiki#other)
+* [Floating Objects / Wave Displacement](https://github.com/jolix/Low-Poly-Water/wiki#floating-objects--wave-displacement)
+* [Version Notes](https://github.com/jolix/Low-Poly-Water/wiki#version-notes)
+* [Refunds](https://github.com/jolix/Low-Poly-Water/wiki#refunds)
