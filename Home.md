@@ -1,4 +1,4 @@
-__UNITY 5.5 fix: change "550" to "560" on line 5 of LowPolyWaterv2/Shaders/LPWCompatibility.cginc. Update will come ASAP.__
+_UNITY 5.5 fix: change "550" to "560" on line 5 of LowPolyWaterv2/Shaders/LPWCompatibility.cginc. Update will come ASAP._
 
 Welcome to the wiki and thank you for purchasing Low Poly Water!
 
