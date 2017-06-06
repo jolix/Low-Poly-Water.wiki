@@ -152,6 +152,12 @@ To enable floating:
 
 
 # Version Notes
+v2.02:
+- GLES build fix in 5.4 & 5.5
+
+v2.01:
+- Unity 5.5 Import fix
+
 v2.00:
 - Reflection and refraction support
 - Shadow receiving
