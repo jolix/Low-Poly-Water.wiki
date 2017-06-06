@@ -1,4 +1,4 @@
-Welcome to the wiki and thank you for purchasing Low Poly Water!
+Welcome to the wiki and thank you for purchasing Low Poly Water GPU!
 
 **Please consider [rating](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=Low%20Poly%20Water) or leaving [a review](http://u3d.as/GbJ). This will help the growth of this asset.**
 
