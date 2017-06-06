@@ -11,7 +11,7 @@ For support and feedback: [jolixmail@gmail.com](mailto:jolixmail@gmail.com)
 ☑ Mobile devices with [Shader Model 3.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or higher.<br>
 ☑ Virtual reality devices<br>
 ☑ Desktop and consoles<br>
-☑ Orthogonal camera<br>
+☑ Orthographic camera<br>
 
 Have you done something cool with it? Are you interested in being featured in the demo reel? Don't hesitate to contact 
 jolixmail@gmail.com!
