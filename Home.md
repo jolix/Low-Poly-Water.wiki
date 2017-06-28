@@ -141,13 +141,16 @@ To enable floating:
 
     `#define LPW_DISPLACE`
 
-2. Set `enableDisplace` to `true` at line 30 of `LowPolyWaterv2/Scripts/LowPolyWaterScript.cs`:
+2. Replace line 9 with of `LowPolyWaterv2/Shaders/LPWNoise.cginc`: 
+    `return frac(sin(n)*10.0);`
+
+3. Set `enableDisplace` to `true` at line 30 of `LowPolyWaterv2/Scripts/LowPolyWaterScript.cs`:
 
     `static bool enableDisplace = true;`
 
-3. Make sure _Enable Waves_ is set to _HighQuality_ in the material inspector.
+4. Make sure _Enable Waves_ is set to _HighQuality_ in the material inspector.
 
-4. The vertical displacement is returned by:
+5. The vertical displacement is returned by:
 
     `float LPWAsset.Displacement.Get(Vector3 position, Material waterMaterial);`
 
