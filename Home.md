@@ -155,6 +155,9 @@ To enable floating:
 
     `float LPWAsset.Displacement.Get(Vector3 position, Material waterMaterial);`
 
+    It gets you the vertical ( Y-axis ) displacement of the water, given the position on the water plane. It is the height of the wave at a certain location.
+    You can use it like this in a script: `var waveHeight = LPWAsset.Displacement.Get(position, waterMaterial);`
+
 
 # Version Notes
 v2.02:
