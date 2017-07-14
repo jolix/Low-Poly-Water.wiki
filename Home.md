@@ -131,6 +131,21 @@ Noise Texture (A) | A single-channel (8-bit alpha) texture with random numbers b
 Write to Depth Buffer | Render to the Z-Buffer. Enabling this allows image effects that use the Z-Buffer (like Depth of Field) to work properly. If shadows are enabled, the mesh is written to the depth buffer by default.
 Show Surface Underwater | If this is enabled, back-face culling is turned off (_Cull Off_). An underwater system or underwater effects are not supported. Disable for best performance.
 
+# Infinite Ocean
+
+This package only supports static LOD (Grid -> Hexagonal LOD). This means that triangles get bigger further away. 
+This also means you're supposed to stay near the center and not explore the ocean.
+
+If you want an infinite sea you can explore, then you could set up a [dynamic tiling system](https://youtu.be/xlSkYjiE-Ck?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3&t=23). This is possible with this asset, but will require quite some more scripting work on your part.
+
+
+# Depth of Field
+
+Depth of field uses the geometry depth-buffer. 
+Transparent objects are not drawn to that depth-buffer, so this won't work (Unity limitation).
+If you want transparency AND depth of field, you can enable shadows and it will work this way.
+If want depth of field, but don't care for transparency, let me know, I can fix that for you. :)
+
 # Floating Objects / Wave Displacement
 
 This feature is still in development and not fully supported.
