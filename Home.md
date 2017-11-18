@@ -136,7 +136,7 @@ Show Surface Underwater | If this is enabled, back-face culling is turned off (_
 This package only supports static LOD (Grid -> Hexagonal LOD). This means that triangles get bigger further away. 
 This also means you're supposed to stay near the center and not explore the ocean.
 
-If you want an infinite sea you can explore, then you could set up a [dynamic tiling system](https://youtu.be/xlSkYjiE-Ck?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3&t=23). This is possible with this asset, but will require quite some more scripting work on your part.
+If you want an infinite sea you can explore, then you could set up a [dynamic tiling system](https://youtu.be/xlSkYjiE-Ck?list=PLFt_AvWsXl0eBW2EiBtl_sxmDtSgZBxB3&t=23). This is possible with this asset, but will require quite some more scripting work on your part (place tiles size*sqrt(3) from each other).
 
 
 # Depth of Field
