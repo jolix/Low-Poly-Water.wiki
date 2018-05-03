@@ -3,7 +3,7 @@ Welcome to the wiki and thank you for purchasing Low Poly Water GPU!
 **Please consider [rating](https://www.assetstore.unity3d.com/en/#!/account/downloads/search=Low%20Poly%20Water) or leaving [a review](http://u3d.as/GbJ). This will help the growth of this asset.**
 
 
-For support, issues, feature requests and feedback: [Github Issues](https://github.com/jolix/Low-Poly-Water/issues) 
+For support, issues, feature requests and feedback: jolixmail@gmail.com
 <br>
 
 <strong>Supports:</strong><br>
