@@ -9,7 +9,7 @@ For support, issues, feature requests and feedback: [Github Issues](https://gith
 <strong>Supports:</strong><br>
 ☑ [Shader Model 3.0](https://docs.unity3d.com/Manual/SL-ShaderCompileTargets.html) or higher <br>
 ☑ Shader Model 2.0: limited features<br>
-☑ Mobile devices<br>
+☑ Mobile devices (limited)<br>
 ☑ Virtual reality devices (limited)<br>
 ☑ Desktop and consoles<br>
 ☑ Orthographic camera<br>
