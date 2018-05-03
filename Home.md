@@ -14,8 +14,6 @@ For support, issues, feature requests and feedback: [Github Issues](https://gith
 ☑ Desktop and consoles<br>
 ☑ Orthographic camera<br>
 
-Have you done something cool with it? Are you interested in being featured in the demo reel? Don't hesitate to contact 
-jolixmail@gmail.com!
 
 ## Getting Started
 
