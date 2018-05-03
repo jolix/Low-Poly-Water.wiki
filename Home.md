@@ -215,7 +215,3 @@ v1.02:
 - Proper shore opacity
 
 v1.01: Meshes are not saved, but regenerated on load
-
-# Refunds
-
-Refunds are possible within 14 days of purchasing the asset. Please contact [jolixmail@gmail.com](mailto:jolixmail@gmail.com) with your invoice number.
