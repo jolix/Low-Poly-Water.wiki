@@ -9,5 +9,6 @@
   * [Other](https://github.com/jolix/Low-Poly-Water/wiki#other)
 * [Floating Objects / Wave Displacement](https://github.com/jolix/Low-Poly-Water/wiki#floating-objects--wave-displacement)
 * [Infinite Ocean](https://github.com/jolix/Low-Poly-Water/wiki#infinite-ocean)
+* [Tiling](https://github.com/jolix/Low-Poly-Water/wiki#infinite-ocean)
 * [Depth of Field](https://github.com/jolix/Low-Poly-Water/wiki#depth-of-field)
 * [Version Notes](https://github.com/jolix/Low-Poly-Water/wiki#version-notes)
